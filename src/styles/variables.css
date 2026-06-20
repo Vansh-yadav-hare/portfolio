@@ -1,0 +1,34 @@
+:root {
+  --color-primary: #8b5cf6;
+  --color-secondary: #0f172a;
+  --color-accent: #10b981;
+  --color-dark: #030712;
+  --color-text: #f8fafc;
+  --color-muted: #64748b;
+  
+  --transition-fast: 0.2s ease-out;
+  --transition-normal: 0.3s ease-out;
+  --transition-slow: 0.5s ease-out;
+}
+
+:root.theme-cyber {
+  --color-primary: #f59e0b;
+  --color-secondary: #18181b;
+  --color-accent: #06b6d4;
+  --color-dark: #09090b;
+  --color-text: #fafafa;
+  --color-muted: #71717a;
+}
+
+:root.theme-matrix {
+  --color-primary: #22c55e;
+  --color-secondary: #050b07;
+  --color-accent: #86efac;
+  --color-dark: #020503;
+  --color-text: #f0fdf4;
+  --color-muted: #4b5563;
+}
+
+html {
+  color-scheme: dark;
+}
